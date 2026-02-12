@@ -10,7 +10,7 @@ namespace tejtermek
     {
         public string tipus;
 
-        public Vaj(string tipus, double zsírtartalom, string laktozmentes, double hofok) : base(zsírtartalom, laktozmentes, hofok)
+        public Vaj(string tipus, double zsírtartalom, string laktozmentes, double hofok, bool titok_nyert) : base(zsírtartalom, laktozmentes, hofok, titok_nyert)
         {
             this.tipus = tipus;
 

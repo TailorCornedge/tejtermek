@@ -26,3 +26,4 @@ C:\Users\szaboko\Desktop\tejtermek\obj\Debug\net9.0\refint\tejtermek.dll
 C:\Users\szaboko\Desktop\tejtermek\obj\Debug\net9.0\tejtermek.pdb
 C:\Users\szaboko\Desktop\tejtermek\obj\Debug\net9.0\tejtermek.genruntimeconfig.cache
 C:\Users\szaboko\Desktop\tejtermek\obj\Debug\net9.0\ref\tejtermek.dll
+C:\Users\szaboko\Desktop\tejtermek\obj\Debug\net9.0\tejtermek.sourcelink.json

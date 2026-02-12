@@ -10,7 +10,7 @@ namespace tejtermek
     {
         public string nemzet;
 
-        public Tej(string nemzet, double zsírtartalom, string laktozmentes, double hofok) : base(zsírtartalom, laktozmentes, hofok)
+        public Tej(string nemzet, double zsírtartalom, string laktozmentes, double hofok, bool titok_nyert) : base(zsírtartalom, laktozmentes, hofok, titok_nyert)
         {
             this.nemzet = nemzet;
 

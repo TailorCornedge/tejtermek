@@ -10,7 +10,7 @@ namespace tejtermek
     {
         public string nev;
 
-        public Sajt(string nev, double zsírtartalom, string laktozmentes, double hofok) : base (zsírtartalom, laktozmentes, hofok)
+        public Sajt(string nev, double zsírtartalom, string laktozmentes, double hofok, bool titok_nyert) : base(zsírtartalom, laktozmentes, hofok, titok_nyert)
         {
             this.nev = nev;
 
@@ -40,6 +40,17 @@ namespace tejtermek
             }
             return false;
         }
-        
+        public bool nyeremeny()
+        {
+            if (this.titok_nyert == true)
+            {
+                Random rnd = new Random();
+                if (rnd.Next(1, 4) == 1)
+                {
+                    return true;
+                }
+            }
+            return false;
+        }
     }
 }

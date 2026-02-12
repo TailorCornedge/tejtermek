@@ -10,7 +10,7 @@ namespace tejtermek
     {
         public string eloallitas;
 
-        public Tejfol(string eloallitas, double zsírtartalom, string laktozmentes, double hofok) : base(zsírtartalom, laktozmentes, hofok)
+        public Tejfol(string eloallitas, double zsírtartalom, string laktozmentes, double hofok, bool titok_nyert) : base(zsírtartalom, laktozmentes, hofok, titok_nyert)
         {
             this.eloallitas = eloallitas;
 
